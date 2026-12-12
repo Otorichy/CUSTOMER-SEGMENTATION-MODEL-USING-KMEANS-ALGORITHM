@@ -14,7 +14,7 @@ st.set_page_config(
     layout="centered"
 )
 
-st.title("🛍️ Customer Segmentation App")
+st.title("🛍️ Customer Segmentation App By OTOTECHNOLOGIES(Tochukwu Onyejekwulum")
 st.write("Identify customer groups using K-Means clustering.")
 
 # Customer inputs
