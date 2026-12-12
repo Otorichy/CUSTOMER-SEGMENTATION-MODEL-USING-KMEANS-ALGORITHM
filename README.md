@@ -1,5 +1,6 @@
 # CUSTOMER-SEGMENTATION-MODEL-USING-KMEANS-ALGORITHM
 # Customer Segmentation Using K-Means Clustering
+LINK TO THE DEPLOYED LIVE APP https://customer-segmentation-model-using-kmeans-algorithm.streamlit.app/ 
 
 ## Project Overview
 This project applies unsupervised machine learning to segment customers based on their annual income and spending behavior using the K-Means clustering algorithm.
