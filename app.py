@@ -9,7 +9,7 @@ scaler = joblib.load("customer_segmentation_scaler.pkl")
 
 # Page configuration
 st.set_page_config(
-    page_title="Customer Segmentation App",
+    page_title="Customer Segmentation App by Ototechnologies",
     page_icon="🛍️",
     layout="centered"
 )
